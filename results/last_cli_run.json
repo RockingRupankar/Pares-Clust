@@ -1,0 +1,25 @@
+[
+  {
+    "dataset_id": "dry_bean",
+    "representation": "X",
+    "mode": "unknown_k",
+    "eval_scope": "full_13611",
+    "n_rows": 13611,
+    "d_raw": 16,
+    "n_features_selected": 7,
+    "n_dep_groups": 6,
+    "backup_level": 1,
+    "chosen_k": 6,
+    "routed_ensemble": true,
+    "predict_mode": "sr_abgc_consensus",
+    "core_fraction": 0.7770920578943502,
+    "ari_vs_truth": 0.5911956891273946,
+    "nmi_vs_truth": 0.6880438750267308,
+    "cluster_acc": 0.7657042098302843,
+    "silhouette": 0.4102243185043335,
+    "davies_bouldin": 0.7811851703094486,
+    "pert_stability_ari": 0.8907023788979789,
+    "fit_runtime_sec": 14.837,
+    "predict_runtime_sec": 0.594
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "note": "Lightweight dataset link manifest for PARES-CLUST (avoids duplicating ~2 GB of processed .npy arrays inside this repo). Config points to ../data/processed and ../NACC-NEXTGEN/data/embeddings.",
+  "datasets": {
+    "har": {
+      "name": "Human Activity Recognition (UCI HAR)",
+      "local_processed_rel": "../data/processed/har",
+      "local_processed_uri": "file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/processed/har",
+      "source_page": "https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones",
+      "canonical_url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+      "download_url": "https://huggingface.co/datasets/ankislyakov/uci-har/resolve/main/UCI-HAR-Dataset.zip",
+      "sha256_raw_zip": "64bd9b9f07215aa60a78626eba3838091f65c08d045ecdf3358f6af679ec8792",
+      "rows": 10299,
+      "features": 561,
+      "classes": 6
+    },
+    "covertype": {
+      "name": "Forest Covertype",
+      "local_processed_rel": "../data/processed/covertype",
+      "local_processed_uri": "file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/processed/covertype",
+      "source_page": "https://archive.ics.uci.edu/dataset/31/covertype",
+      "canonical_url": "https://archive.ics.uci.edu/static/public/31/covertype.zip",
+      "download_url": "https://ndownloader.figshare.com/files/5976039",
+      "sha256_raw_gz": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771",
+      "rows": 581012,
+      "features": 54,
+      "classes": 7
+    },
+    "dry_bean": {
+      "name": "Dry Bean Dataset",
+      "local_processed_rel": "../data/processed/dry_bean",
+      "local_processed_uri": "file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/processed/dry_bean",
+      "source_page": "https://archive.ics.uci.edu/dataset/602/dry+bean+dataset",
+      "canonical_url": "https://archive.ics.uci.edu/static/public/602/dry+bean+dataset.zip",
+      "download_url": "https://raw.githubusercontent.com/st20193636/DryBeanDataset/main/DryBeanDataset/Dry_Bean_Dataset.xlsx",
+      "sha256_raw_xlsx": "53eb06acc80dbffbc819d3787e186ad634008915035057208d501925cc64cac5",
+      "rows": 13611,
+      "features": 16,
+      "classes": 7
+    },
+    "cifar10": {
+      "name": "CIFAR-10 (with ResNet-18 PCA & Frozen DINOv2 ViT-S/14 L2 Embeddings)",
+      "local_processed_rel": "../data/processed/cifar10",
+      "local_processed_uri": "file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/processed/cifar10",
+      "local_dinov2_rel": "../NACC-NEXTGEN/data/embeddings",
+      "local_dinov2_uri": "file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/NACC-NEXTGEN/data/embeddings",
+      "source_page": "https://www.cs.toronto.edu/~kriz/cifar.html",
+      "download_url": "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz",
+      "sha256_raw_tar_gz": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+      "dinov2_model_repo": "https://github.com/facebookresearch/dinov2",
+      "dinov2_model_id": "facebookresearch/dinov2:dinov2_vits14",
+      "rows": 60000,
+      "features_primary": 384,
+      "classes": 10
+    },
+    "unsw_nb15": {
+      "name": "UNSW-NB15 Network Intrusion Dataset",
+      "local_processed_rel": "../data/processed/unsw_nb15",
+      "local_processed_uri": "file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/processed/unsw_nb15",
+      "source_page": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+      "download_files": [
+        {
+          "filename": "NUSW-NB15_features.csv",
+          "url": "https://huggingface.co/datasets/Mouwiya/UNSW-NB15/resolve/main/NUSW-NB15_features.csv",
+          "sha256": "c55f19cceebb6360dc50f44f8a5f246ccefbcf8a6c604ac1ad46e643869cafce",
+          "size_bytes": 4044
+        },
+        {
+          "filename": "train-00000-of-00002.parquet",
+          "url": "https://huggingface.co/datasets/Mouwiya/UNSW-NB15/resolve/main/data/train-00000-of-00002.parquet",
+          "sha256": "2aada2a26d061111f4e8fb84e716f5f11264fee71abe04697d42cb89e488d047",
+          "size_bytes": 124419404
+        },
+        {
+          "filename": "train-00001-of-00002.parquet",
+          "url": "https://huggingface.co/datasets/Mouwiya/UNSW-NB15/resolve/main/data/train-00001-of-00002.parquet",
+          "sha256": "7c6699ae967567977dee9e9193543b515255f4e1671ca79bf9ae65e7866ffef1",
+          "size_bytes": 105596940
+        },
+        {
+          "filename": "UNSW_NB15_training-set.csv",
+          "url": "https://huggingface.co/datasets/Mireu-Lab/UNSW-NB15/resolve/main/train.csv",
+          "sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559",
+          "size_bytes": 15380800
+        },
+        {
+          "filename": "UNSW_NB15_testing-set.csv",
+          "url": "https://huggingface.co/datasets/Mireu-Lab/UNSW-NB15/resolve/main/test.csv",
+          "sha256": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa",
+          "size_bytes": 32293018
+        }
+      ],
+      "rows": 2280090,
+      "features": 83,
+      "classes_binary": 2,
+      "classes_attack_cat": 10
+    }
+  }
+}

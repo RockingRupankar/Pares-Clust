@@ -1,0 +1,2 @@
+dataset_id,representation,mode,eval_scope,n_rows,d_raw,n_features_selected,n_dep_groups,backup_level,chosen_k,routed_ensemble,predict_mode,core_fraction,ari_vs_truth,nmi_vs_truth,cluster_acc,silhouette,davies_bouldin,pert_stability_ari,fit_runtime_sec,predict_runtime_sec
+dry_bean,X,unknown_k,full_13611,13611,16,7,6,1,6,True,sr_abgc_consensus,0.7770920578943502,0.5911956891273946,0.6880438750267308,0.7657042098302843,0.4102243185043335,0.7811851703094486,0.8907023788979789,14.837,0.594

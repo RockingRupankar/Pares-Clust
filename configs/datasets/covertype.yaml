@@ -1,0 +1,17 @@
+dataset_id: "covertype"
+display_name: "Forest Covertype"
+domain: "environmental_mixed"
+expected_rows: 581012
+expected_features: 54
+expected_classes: 7
+k_range: [2, 11]
+dev_limit: 4000
+val_limit: 4000
+subset_limit: 12000
+eval_scope_full: "full_581012"
+eval_scope_subset: "documented_subset_12000"
+continuous_count: 10
+binary_count: 44
+normalize_l2: false
+primary_representation: "X"
+alt_representations: []

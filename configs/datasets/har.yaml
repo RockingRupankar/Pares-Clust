@@ -1,0 +1,17 @@
+dataset_id: "har"
+display_name: "Human Activity Recognition (HAR)"
+domain: "sensor_timeseries"
+expected_rows: 10299
+expected_features: 561
+expected_classes: 6
+k_range: [2, 10]
+dev_limit: 2500
+val_limit: 2500
+subset_limit: 10299
+eval_scope_full: "full_10299"
+eval_scope_subset: "full_10299"
+continuous_ratio: 1.0
+categorical_groups: []
+normalize_l2: false
+primary_representation: "X"
+alt_representations: ["X_pca50"]

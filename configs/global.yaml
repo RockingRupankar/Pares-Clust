@@ -1,0 +1,67 @@
+project:
+  name: "PARES-CLUST"
+  algorithm_name: "PARES-CLUST"
+  random_seed: 42
+  data_root: "../data/processed"
+  legacy_embeddings_root: "../data/embeddings"
+  nextgen_embeddings_root: "../NACC-NEXTGEN/data/embeddings"
+  results_root: "results"
+  reports_root: "reports"
+
+splits:
+  stage_a_dev_seeds: [101, 102]
+  stage_b_val_seeds: [201, 202, 203]
+  stage_c_heldout_seeds: [301, 302, 303]
+  reproducibility_seeds: [11, 22, 33, 44, 55]
+
+perturbations:
+  stage_a_dev:
+    - {name: "gaussian", level: 0.10}
+    - {name: "gaussian", level: 0.20}
+    - {name: "subsample", level: 0.80}
+    - {name: "feature_dropout", level: 0.85}
+  stage_b_routing:
+    - {name: "feature_wise", level: 0.12}
+    - {name: "missing_imputation", level: 0.12}
+    - {name: "outlier_injection", level: 0.08}
+  stage_c_known:
+    - "gaussian"
+    - "feature_wise"
+    - "outlier_injection"
+    - "feature_corruption"
+    - "missing_imputation"
+  stage_c_unseen:
+    - "covariance_scale_shift"
+    - "block_burst_dropout"
+    - "adversarial_sign_rank_swap"
+    - "imbalance_bootstrap_shift"
+  stage_c_default_level: 0.15
+  stage_c_severity_sweep: [0.05, 0.10, 0.20, 0.30]
+
+optimization:
+  eval_budget: 160
+  pop_size: 20
+  n_generations: 8
+
+pares_clust:
+  corr_group_threshold: 0.85
+  min_k: 2
+  max_k: 12
+  k_cv_splits: 3
+  n_base_views: 10
+  n_anchors: 300
+  knn_neighbors: 15
+  core_threshold: 0.80
+  border_threshold: 0.50
+  objectives: ["Q_norm", "S_cross", "F_group_stab", "G_eff_gran", "minus_C"]
+  routing:
+    # Stage-B unlabeled threshold calibrated from first principles before test execution:
+    # Ensemble invoked only when view disagreement OR perturbation slope shows genuine gain without overfitting
+    disagreement_delta_threshold: 0.015
+    min_ensemble_val_gain: 0.005
+    max_val_std_inflation: 0.015
+
+validation:
+  strict_zero_label_leakage: true
+  significance_alpha: 0.05
+  bootstrap_resamples: 2000
