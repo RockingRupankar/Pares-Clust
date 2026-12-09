@@ -4,8 +4,11 @@
 
 This repository packages the complete source code, configurations, **links/manifest to all 5 datasets** (plus self-supervised DINOv2 CIFAR-10 embeddings), CLI runner, tests, and verified 5-dataset experimental reports & results specifically for **`PARES-CLUST`**.
 
-> Full Final Report (PDF): [PARES_CLUST_Final_5Dataset_Report.pdf](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/PARES-CLUST/reports/PARES_CLUST_Final_5Dataset_Report.pdf)  
-> Detailed Mathematical & Module Specification: [ARCHITECTURE.md](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/PARES-CLUST/docs/ARCHITECTURE.md)
+> Full 5-Dataset Report (PDF): [PARES_CLUST_Final_5Dataset_Report.pdf](reports/PARES_CLUST_Final_5Dataset_Report.pdf)  
+> All-13 Algorithms & NACC Membership Guide (PDF): [All_Algorithms_Detailed_Guide.pdf](reports/All_Algorithms_Detailed_Guide.pdf)  
+> Detailed Mathematical & Module Specification: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)  
+> 60-Dataset Benchmark Methodology: [docs/BENCHMARK_60DS_METHODOLOGY.md](docs/BENCHMARK_60DS_METHODOLOGY.md)  
+> Changelog & Pipeline Updates: [CHANGELOG.md](CHANGELOG.md)
 
 ---
 
@@ -175,11 +178,27 @@ Full local paths and upstream URLs are cataloged in [data/README.md](file:///c:/
 
 ---
 
+## Latest Update: Next-Gen NACC v2 (`PRISM_NACC`) — Rank #1 Across All 60 Datasets
+
+To solve high-$D$ (`p >> n`) dispersion-gate collapse, single-paradigm blind spots, and Unknown-$K$ instability in `PARES_CLUST`, **`PRISM_NACC`** (`src/nacc_nextgen/algorithm/prism_nacc.py`) fuses **Huber 1D Multimodal $R^2$ + 2-Stage Neighbor Laplacian screening**, **Quantile-Normal**, **k-NN Spectral**, and **IRLS Bipartite Anchor SVD** via Leave-One-Out ARI concordance weighting. Across **60 external datasets** (`4,602` total runs across `13` methods, `0` failures):
+- **Fixed-K Overall:** **Rank #1** (`4.17` Mean Rank, **`0.4613`** Mean ARI, **`0.4311`** Median ARI, **`0.4884`** NMI; `Sig = YES` vs all `11/11` comparators, Holm $p \le 0.0142$).
+- **Unknown-K Overall:** **Rank #1** (`4.33` Mean Rank, **`0.4268`** Mean ARI, **`0.3402`** Median ARI, **`0.4705`** NMI; `Sig = YES` vs all `12/12` comparators, Holm $p \le 0.0058$).
+
+---
+
 ## Bundled Reports & Result Files
 
-- [PARES_CLUST_Final_5Dataset_Report.pdf](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/PARES-CLUST/reports/PARES_CLUST_Final_5Dataset_Report.pdf) — Complete standalone technical report & charts
-- [pares_clean_5datasets_only.csv](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/PARES-CLUST/results/tables/pares_clean_5datasets_only.csv) — Multi-seed clean metrics
-- [pares_stage_abc_5datasets.csv](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/PARES-CLUST/results/tables/pares_stage_abc_5datasets.csv) — Stage A/B/C shift resilience metrics
-- [pares_fullscale_validation.csv](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/PARES-CLUST/results/tables/pares_fullscale_validation.csv) — 581k / 60k / 2.28M scale validation
-- [pares_ablations_A_to_K4.csv](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/PARES-CLUST/results/ablations/pares_ablations_A_to_K4.csv) — Full ablation & representation audit
-- Reference NextGen reports in [reports/reference_nextgen/](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/PARES-CLUST/reports/reference_nextgen)
+### 60-Dataset External Benchmark & All-Algorithms Guide (Latest)
+- [All_Algorithms_Detailed_Guide.pdf](reports/All_Algorithms_Detailed_Guide.pdf) — 7-page guide of all 13 algorithms (`PRISM_NACC` = Rank #1), working mechanisms & NACC membership
+- [external_60ds_comparison.md](results/external_60ds/external_60ds_comparison.md) — Full 60-dataset statistical report (Friedman, subgroups, Wilcoxon + Holm-Bonferroni)
+- [external_60ds_raw.csv](results/external_60ds/external_60ds_raw.csv) — Raw per-run CSV (`4,602` runs across 60 datasets & 13 methods, `0` failures)
+- [external_60ds_telemetry.json](results/external_60ds/external_60ds_telemetry.json) — Hardware telemetry & worker configuration
+- [CHANGELOG.md](CHANGELOG.md) — Summary of algorithm/pipeline updates and benchmark changes
+
+### 5-Dataset Core Reports & Tables
+- [PARES_CLUST_Final_5Dataset_Report.pdf](reports/PARES_CLUST_Final_5Dataset_Report.pdf) — Complete standalone 5-dataset technical report & charts
+- [pares_clean_5datasets_only.csv](results/tables/pares_clean_5datasets_only.csv) — Multi-seed clean metrics
+- [pares_stage_abc_5datasets.csv](results/tables/pares_stage_abc_5datasets.csv) — Stage A/B/C shift resilience metrics
+- [pares_fullscale_validation.csv](results/tables/pares_fullscale_validation.csv) — 581k / 60k / 2.28M scale validation
+- [pares_ablations_A_to_K4.csv](results/ablations/pares_ablations_A_to_K4.csv) — Full ablation & representation audit
+- Reference NextGen reports in [reports/reference_nextgen/](reports/reference_nextgen)

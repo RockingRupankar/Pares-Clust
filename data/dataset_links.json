@@ -94,5 +94,19 @@
       "classes_binary": 2,
       "classes_attack_cat": 10
     }
+  },
+  "external_60ds_suite": {
+    "description": "Full 60-dataset DMSC/GLS external benchmark suite (47 real cohorts + 13 synthetic generators)",
+    "total_datasets": 60,
+    "real_cohorts_count": 47,
+    "synthetic_datasets_count": 13,
+    "local_loader_rel": "../data/loader.py",
+    "local_loader_uri": "file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/loader.py",
+    "local_manifest_rel": "../data/manifest.json",
+    "local_manifest_uri": "file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/manifest.json",
+    "local_cohorts_rel": "../data/cohorts",
+    "local_cohorts_uri": "file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/cohorts",
+    "local_synthetic_rel": "../data/synthetic",
+    "local_synthetic_uri": "file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/synthetic"
   }
 }

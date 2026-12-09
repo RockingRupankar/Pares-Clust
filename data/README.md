@@ -21,6 +21,19 @@ All machine-readable local links, upstream URLs, and SHA-256 checksums are also 
 
 ---
 
+## Linked 60-Dataset External Benchmark Suite (`DMSC / GLS`)
+
+In addition to the 5 core large-scale datasets above, the updated `PARES-CLUST` evaluation links directly to the **60-dataset suite** (**47 real cohorts** + **13 synthetic generators**):
+
+| Resource | Count / Scope | Local Workspace Link |
+| :--- | :--- | :--- |
+| **Uniform Dataset Loader** | `list_datasets()`, `load_dataset()` | [../data/loader.py](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/loader.py) |
+| **60-Dataset Manifest** | 47 real cohorts metadata (`features.parquet` + `labels.csv`) | [../data/manifest.json](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/manifest.json) |
+| **Real Cohorts Folder** | 47 omics (`p >> n`), clinical/tabular & large-N cohorts | [../data/cohorts](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/cohorts) |
+| **Synthetic Generators** | 13 synthetic stress-test datasets (`synth_*`) | [../data/synthetic](file:///c:/Users/USER/OneDrive/Desktop/NACC%20Gaps/data/synthetic) |
+
+---
+
 ## Zero Label Leakage Guarantee
 
 Ground-truth arrays (`y.npy`, `y_attack.npy`) remain strictly isolated from scaling, feature gating/selection (`DeGSA-FS`), cluster cardinality estimation (`SR-K`), base view generation (`PF-Views`), Stage-B validation routing, and `SR-ABGC` consensus fitting. Labels are read exclusively post-hoc via `load_ground_truth_labels()`.

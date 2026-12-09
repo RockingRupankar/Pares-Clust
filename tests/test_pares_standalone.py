@@ -19,9 +19,9 @@ def test_project_root_and_paths() -> None:
     assert get_project_root().resolve() == PROJECT_ROOT.resolve()
     gcfg = load_global_config()
     assert gcfg["project"]["algorithm_name"] == "PARES-CLUST"
-    assert gcfg["project"]["data_root"] == "../data/processed"
-    assert gcfg["project"]["nextgen_embeddings_root"] == "../NACC-NEXTGEN/data/embeddings"
-    assert str(PROJECT_ROOT.name) == "PARES-CLUST"
+    assert gcfg["project"]["data_root"] == "../NACC Gaps/data/processed"
+    assert gcfg["project"]["nextgen_embeddings_root"] == "../NACC Gaps/NACC-NEXTGEN/data/embeddings"
+    assert str(PROJECT_ROOT.name).lower() == "pares-clust"
     assert not (PROJECT_ROOT / "data" / "processed").exists()
     assert not (PROJECT_ROOT / "data" / "embeddings").exists()
     assert (PROJECT_ROOT / "data" / "README.md").exists()

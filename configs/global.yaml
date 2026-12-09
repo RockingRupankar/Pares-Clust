@@ -2,9 +2,9 @@ project:
   name: "PARES-CLUST"
   algorithm_name: "PARES-CLUST"
   random_seed: 42
-  data_root: "../data/processed"
-  legacy_embeddings_root: "../data/embeddings"
-  nextgen_embeddings_root: "../NACC-NEXTGEN/data/embeddings"
+  data_root: "../NACC Gaps/data/processed"
+  legacy_embeddings_root: "../NACC Gaps/data/embeddings"
+  nextgen_embeddings_root: "../NACC Gaps/NACC-NEXTGEN/data/embeddings"
   results_root: "results"
   reports_root: "reports"
 
